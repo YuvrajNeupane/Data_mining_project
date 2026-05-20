@@ -1,0 +1,64 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.J48 -C 0.1 -M 2
+Relation:     C__Users_yuvraj_OneDrive - University of Hertfordshire_Semester B_Data mining_Assignment_CW1 Practical-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1-weka.filters.unsupervised.attribute.StringToWordVector-R1-W1000-prune-rate-1.0-T-I-N0-L-stemmerweka.core.stemmers.LovinsStemmer-stopwords-handlerweka.core.stopwords.Rainbow-M1-tokenizerweka.core.tokenizers.WordTokenizer -delimiters " \r\n\t.,;:\'\"()?!"
+Instances:    400
+Attributes:   1617
+              [list of attributes omitted]
+Test mode:    split 66.0% train, remainder test
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+star <= 0
+|   mus <= 0
+|   |   film <= 0
+|   |   |   featur <= 0
+|   |   |   |   sh <= 0: business (197.0/10.0)
+|   |   |   |   sh > 0
+|   |   |   |   |   compan <= 0
+|   |   |   |   |   |   5% <= 0: entertainment (11.0/1.0)
+|   |   |   |   |   |   5% > 0: business (2.0)
+|   |   |   |   |   compan > 0: business (7.0)
+|   |   |   featur > 0: entertainment (12.0)
+|   |   film > 0: entertainment (30.0/1.0)
+|   mus > 0: entertainment (33.0)
+star > 0: entertainment (108.0/2.0)
+
+Number of Leaves  : 	8
+
+Size of the tree : 	15
+
+
+Time taken to build model: 0.66 seconds
+
+=== Evaluation on test split ===
+
+Time taken to test model on test split: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         122               89.7059 %
+Incorrectly Classified Instances        14               10.2941 %
+Kappa statistic                          0.7945
+Mean absolute error                      0.1251
+Root mean squared error                  0.3144
+Relative absolute error                 25.0195 %
+Root relative squared error             62.8762 %
+Total Number of Instances              136     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.970    0.174    0.844      0.970    0.903      0.803    0.881     0.829     business
+                 0.826    0.030    0.966      0.826    0.891      0.803    0.881     0.858     entertainment
+Weighted Avg.    0.897    0.101    0.906      0.897    0.897      0.803    0.881     0.844     
+
+=== Confusion Matrix ===
+
+  a  b   <-- classified as
+ 65  2 |  a = business
+ 12 57 |  b = entertainment
+

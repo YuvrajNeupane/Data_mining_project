@@ -1,0 +1,73 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.J48 -C 0.5 -M 2
+Relation:     C__Users_yuvraj_OneDrive - University of Hertfordshire_Semester B_Data mining_Assignment_CW1 Practical-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1-weka.filters.unsupervised.attribute.StringToWordVector-R1-W1000-prune-rate-1.0-T-I-N0-L-stemmerweka.core.stemmers.LovinsStemmer-stopwords-handlerweka.core.stopwords.Rainbow-M1-tokenizerweka.core.tokenizers.WordTokenizer -delimiters " \r\n\t.,;:\'\"()?!"
+Instances:    400
+Attributes:   1617
+              [list of attributes omitted]
+Test mode:    5-fold cross-validation
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+star <= 0
+|   mus <= 0
+|   |   film <= 0
+|   |   |   featur <= 0
+|   |   |   |   sh <= 0
+|   |   |   |   |   13 <= 0
+|   |   |   |   |   |   show <= 0: business (160.0/4.0)
+|   |   |   |   |   |   show > 0
+|   |   |   |   |   |   |   night <= 0: business (24.0)
+|   |   |   |   |   |   |   night > 0: entertainment (3.0)
+|   |   |   |   |   13 > 0
+|   |   |   |   |   |   million <= 0: business (7.0)
+|   |   |   |   |   |   million > 0: entertainment (3.0)
+|   |   |   |   sh > 0
+|   |   |   |   |   compan <= 0
+|   |   |   |   |   |   5% <= 0: entertainment (11.0/1.0)
+|   |   |   |   |   |   5% > 0: business (2.0)
+|   |   |   |   |   compan > 0: business (7.0)
+|   |   |   featur > 0: entertainment (12.0)
+|   |   film > 0: entertainment (30.0/1.0)
+|   mus > 0: entertainment (33.0)
+star > 0
+|   emerg <= 0: entertainment (102.0)
+|   emerg > 0
+|   |   ar <= 0: business (2.0)
+|   |   ar > 0: entertainment (4.0)
+
+Number of Leaves  : 	14
+
+Size of the tree : 	27
+
+
+Time taken to build model: 0.67 seconds
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances         363               90.75   %
+Incorrectly Classified Instances        37                9.25   %
+Kappa statistic                          0.815 
+Mean absolute error                      0.1041
+Root mean squared error                  0.2962
+Relative absolute error                 20.8135 %
+Root relative squared error             59.231  %
+Total Number of Instances              400     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.905    0.090    0.910      0.905    0.907      0.815    0.907     0.876     business
+                 0.910    0.095    0.905      0.910    0.908      0.815    0.907     0.872     entertainment
+Weighted Avg.    0.908    0.093    0.908      0.908    0.907      0.815    0.907     0.874     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 181  19 |   a = business
+  18 182 |   b = entertainment
+
