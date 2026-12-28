@@ -29,7 +29,7 @@ Each figure links to the saved Weka output it comes from.
 
 | Folder | Contents |
 |---|---|
-| [Report](CW1%20Data%20Mining/Report) | The full write-up. Start with the [PDF](CW1%20Data%20Mining/Report/Text-classification-report.pdf). |
+| [Report](CW1%20Data%20Mining/Report) | The full write-up. Start with the [PDF](CW1%20Data%20Mining/Report/Text-classification-report.pdf). This copy was corrected after submission; its first page says what changed. |
 | [Data](CW1%20Data%20Mining/Data) | The original text files (zip) and the two prepared Weka datasets (ARFF). |
 | [SVM and J48 Model](CW1%20Data%20Mining/SVM%20and%20%20J48%20Model) | Saved Weka output for every model and setting tried. |
 
